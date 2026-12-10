@@ -1,11 +1,11 @@
 Summary:	Converts DOS-style EOLs to UNIX-style EOLs and vice versa
 Name:		dos2unix
-Version:	7.5.7
+Version:	7.5.8
 Release:	1
 License:	BSD
 Group:		Text tools
 Url:		https://waterlander.net/dos2unix/
-Source0:	https://downloads.sourceforge.net/project/dos2unix/dos2unix/%{version}/%{name}-%{version}.tar.gz
+Source0:	https://waterlander.net/dos2unix/files/%{name}-%{version}.tar.gz
 BuildRequires:	make
 BuildRequires:	gettext
 BuildRequires:	perl-devel
